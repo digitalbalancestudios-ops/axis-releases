@@ -7,21 +7,21 @@
         <language>pt-BR</language>
 
         <item>
-            <title>AXIS 1.0.2 — Beta</title>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <title>AXIS 1.0.3 — Beta</title>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
             <description><![CDATA[
-                <h2>AXIS 1.0.2</h2>
+                <h2>AXIS 1.0.3</h2>
                 <ul>
-                    <li>Correção das permissões do instalador.</li>
-                    <li>Melhorias de compatibilidade com o App Sandbox.</li>
-                    <li>Teste de atualização remota.</li>
+                    <li>Atualização da assinatura digital do aplicativo.</li>
+                    <li>Melhorias na compatibilidade com o Sparkle.</li>
+                    <li>Teste de instalação remota.</li>
                 </ul>
             ]]></description>
             <enclosure
-                url="https://github.com/digitalbalancestudios-ops/axis-releases/releases/download/v1.0.2/AXIS-1.0.2.zip"
-                sparkle:edSignature="QMX1LGLa6Er/SPUwi8fnVscmOdDmhpMaBYhM5AxjnuJYMUi3eHwZX7zeD1b3J6x8nsDA5sdfo+gfCeY0OZWHCQ=="
-                length="2756108"
+                url="https://github.com/digitalbalancestudios-ops/axis-releases/releases/download/v1.0.3/AXIS-1.0.3.zip"
+                sparkle:edSignature="fi0p6JxDKnTj4XTfLD9eZyqsjOJROejYYFUDD28hRDDdrciNiBrKfFF9tP1WvsefZ4RlbPfaZGajeLYgGq8TDA=="
+                length="2769154"
                 type="application/octet-stream"/>
         </item>
     </channel>
