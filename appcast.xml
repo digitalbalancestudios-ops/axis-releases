@@ -7,6 +7,25 @@
         <language>pt-BR</language>
 
         <item>
+            <title>AXIS 1.1.0 — Metas e tarefas recorrentes · Build 20</title>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h2>Metas e tarefas recorrentes</h2>
+                <ul>
+                    <li>Acompanhe metas de dinheiro, peso, frequência, tempo e quantidade ou defina sua própria unidade.</li>
+                    <li>Edite os valores na própria meta e veja quanto falta para atingir o objetivo.</li>
+                    <li>Registre conclusões, desfaça o último registro ou restaure a contagem.</li>
+                    <li>Alterne entre tarefas compactas e completas e adicione lembretes com a meta recolhida.</li>
+                </ul>
+            ]]></description>
+            <enclosure url="https://github.com/digitalbalancestudios-ops/axis-releases/releases/download/v1.1.0/AXIS-1.1.0-Build20.zip"
+                sparkle:edSignature="aCZAXa1wpLWnQXgl2Nso+G9HiAI3m6wJlcKU2azxpu5gs0/4CkOWe/WVcJGOM/SHoiV5ctK7qmHvADkNpUN3Bg=="
+                length="6736329" type="application/octet-stream"/>
+        </item>
+
+        <item>
             <title>AXIS 1.0.6 — Universal · Build 7</title>
             <sparkle:version>7</sparkle:version>
             <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
