@@ -7,6 +7,19 @@
         <language>pt-BR</language>
 
         <item>
+            <title>AXIS 1.0.6 — Universal · Build 7</title>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h2>AXIS Universal</h2>
+                <p>Um único download para Macs com Intel ou Apple Silicon. O macOS seleciona a arquitetura adequada ao seu processador.</p>
+                <p>Requer macOS Sonoma 14 ou posterior.</p>
+            ]]></description>
+            <enclosure url="https://github.com/digitalbalancestudios-ops/axis-releases/releases/download/v1.0.6/AXIS-1.0.6-Build7.zip" sparkle:edSignature="jvB+iVMrPB/KOMYHAf3bdHUWy8OCInXluv9N6ckpbmDRRThX85LzSo+G6MqSD5XW5wG9gRiCC15iyVaS4/ULDg==" length="5018361" type="application/octet-stream"/>
+        </item>
+
+        <item>
             <title>AXIS 1.0.5 — Build 6</title>
             <sparkle:version>6</sparkle:version>
             <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
