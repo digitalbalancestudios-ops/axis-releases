@@ -7,22 +7,50 @@
         <language>pt-BR</language>
 
         <item>
-            <title>AXIS 1.0.3 — Beta</title>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <title>AXIS 1.0.4 — Beta</title>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+
             <description><![CDATA[
-                <h2>AXIS 1.0.3</h2>
+                <h2>AXIS 1.0.4</h2>
+                <p>Uma experiência mais intuitiva, personalizada e dinâmica.</p>
+
+                <h3>Recorrência e ciclos</h3>
                 <ul>
-                    <li>Atualização da assinatura digital do aplicativo.</li>
-                    <li>Melhorias na compatibilidade com o Sparkle.</li>
-                    <li>Teste de instalação remota.</li>
+                    <li>Rotinas diárias, semanais, mensais e anuais.</li>
+                    <li>Múltiplas execuções diárias com lembretes automáticos.</li>
+                    <li>Restauração de ciclos e recorrências.</li>
+                    <li>Conclusão manual e reversível.</li>
+                    <li>Definição de etapas para encerramento dos ciclos.</li>
+                    <li>Progresso percentual baseado em ciclos.</li>
+                </ul>
+
+                <h3>Organização</h3>
+                <ul>
+                    <li>Nova seção de projetos pendentes.</li>
+                    <li>Novas opções de ordenação.</li>
+                    <li>Reorganização automática por status.</li>
+                    <li>Personalização de cores em tarefas e fases.</li>
+                    <li>Seleção múltipla de anotações.</li>
+                </ul>
+
+                <h3>Interface e experiência</h3>
+                <ul>
+                    <li>Novos seletores de datas e horários.</li>
+                    <li>Renomeação com clique único.</li>
+                    <li>Botões expansíveis com animações suaves.</li>
+                    <li>Rolagem automática durante a criação de tarefas.</li>
+                    <li>Melhorias de alinhamento e espaçamento.</li>
+                    <li>Correções gerais de interface.</li>
                 </ul>
             ]]></description>
+
             <enclosure
-                url="https://github.com/digitalbalancestudios-ops/axis-releases/releases/download/v1.0.3/AXIS-1.0.3.zip"
-                sparkle:edSignature="fi0p6JxDKnTj4XTfLD9eZyqsjOJROejYYFUDD28hRDDdrciNiBrKfFF9tP1WvsefZ4RlbPfaZGajeLYgGq8TDA=="
-                length="2769154"
+                url="https://github.com/digitalbalancestudios-ops/axis-releases/releases/download/v1.0.4/AXIS-1.0.4-Build5.zip"
+                sparkle:edSignature="UNhs7tGLiC6Onip65PN3r+6nwyUyYGnOUYPUyp423cz43q+R6g9grsytHYF1y1of9JZNlbrb0oh4n2HIfo2OAQ=="
+                length="1358624"
                 type="application/octet-stream"/>
         </item>
+
     </channel>
 </rss>
