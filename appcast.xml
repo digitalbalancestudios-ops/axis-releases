@@ -1,8 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<rss version="2.0"
+    xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
     <channel>
         <title>AXIS — Official Updates</title>
         <description>Official macOS updates for AXIS.</description>
         <language>en</language>
+
+        <item>
+            <title>AXIS 1.0.1 — Beta</title>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <description><![CDATA[
+                <h2>AXIS 1.0.1</h2>
+                <p>Primeira atualização remota do AXIS.</p>
+                <ul>
+                    <li>Integração do sistema de atualizações.</li>
+                    <li>Teste de instalação remota.</li>
+                    <li>Teste de preservação dos projetos.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/digitalbalancestudios-ops/axis-releases/releases/download/v1.0.1/AXIS-1.0.1.zip"
+                sparkle:edSignature="bF3HFvl5ixeQUmImmGe16v7a6Ayt0iSjHjHTnB3ZlWyM6irJM2J9IsvoXyPb1P1bhfatnuou+ZWRPlhNBUopDA=="
+                length="2758427"
+                type="application/octet-stream"/>
+        </item>
+
     </channel>
 </rss>
