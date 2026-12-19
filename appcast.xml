@@ -4,27 +4,25 @@
     <channel>
         <title>AXIS — Official Updates</title>
         <description>Official macOS updates for AXIS.</description>
-        <language>en</language>
+        <language>pt-BR</language>
 
         <item>
-            <title>AXIS 1.0.1 — Beta</title>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <title>AXIS 1.0.2 — Beta</title>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
             <description><![CDATA[
-                <h2>AXIS 1.0.1</h2>
-                <p>Primeira atualização remota do AXIS.</p>
+                <h2>AXIS 1.0.2</h2>
                 <ul>
-                    <li>Integração do sistema de atualizações.</li>
-                    <li>Teste de instalação remota.</li>
-                    <li>Teste de preservação dos projetos.</li>
+                    <li>Correção das permissões do instalador.</li>
+                    <li>Melhorias de compatibilidade com o App Sandbox.</li>
+                    <li>Teste de atualização remota.</li>
                 </ul>
             ]]></description>
             <enclosure
-                url="https://github.com/digitalbalancestudios-ops/axis-releases/releases/download/v1.0.1/AXIS-1.0.1.zip"
-                sparkle:edSignature="bF3HFvl5ixeQUmImmGe16v7a6Ayt0iSjHjHTnB3ZlWyM6irJM2J9IsvoXyPb1P1bhfatnuou+ZWRPlhNBUopDA=="
-                length="2758427"
+                url="https://github.com/digitalbalancestudios-ops/axis-releases/releases/download/v1.0.2/AXIS-1.0.2.zip"
+                sparkle:edSignature="QMX1LGLa6Er/SPUwi8fnVscmOdDmhpMaBYhM5AxjnuJYMUi3eHwZX7zeD1b3J6x8nsDA5sdfo+gfCeY0OZWHCQ=="
+                length="2756108"
                 type="application/octet-stream"/>
         </item>
-
     </channel>
 </rss>
