@@ -7,6 +7,24 @@
         <language>pt-BR</language>
 
         <item>
+            <title>AXIS 1.2.0 — Resumos · Build 21</title>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h2>Resumos</h2>
+                <ul>
+                    <li>Saudação personalizada e uma visão interativa de tarefas, projetos, prazos e conquistas.</li>
+                    <li>Registro de atividades, retrospectiva e projetos pendentes.</li>
+                    <li>Filtros por período e projeto, personalização das seções e rolagem automática.</li>
+                </ul>
+            ]]></description>
+            <enclosure url="https://github.com/digitalbalancestudios-ops/axis-releases/releases/download/v1.2.0/AXIS-1.2.0-Build21.zip"
+                sparkle:edSignature="kZkGUwfL7X7qY9BwsipuMuWznCJDj4kL4MX2UxuNGW+Xp+zMVww24a5TrEh2D9DLMQp8ARr8cvJg6+KiEDmHDQ=="
+                length="8082855" type="application/octet-stream"/>
+        </item>
+
+        <item>
             <title>AXIS 1.1.0 — Metas e tarefas recorrentes · Build 20</title>
             <sparkle:version>20</sparkle:version>
             <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
